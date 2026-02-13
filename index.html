@@ -297,7 +297,10 @@
       if (d < 140) moveNo(e.clientX, e.clientY);
     });
 
-    noBtn.addEventListener("click", e => e.preventDefault());
+    noBtn.addEventListener("click", () => {
+  hint.textContent = "no is not an option sorry";
+  growYes(); 
+});
 
     /* ---------- YES CLICK ---------- */
     yesBtn.addEventListener("click", () => {
